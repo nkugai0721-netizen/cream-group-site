@@ -1766,6 +1766,10 @@ body.page-about .breadcrumb li[aria-current="page"] { color: var(--text-dark); }
 .menu-system dd small { display: block; font-family: 'Noto Sans JP', sans-serif; font-size: 12px; color: var(--white-50); }
 .menu-system__note { font-size: 12px; color: var(--white-50); justify-content: center !important; text-align: center; }
 .menu-heading { text-align: center; font-size: 13px; letter-spacing: 0.3em; color: var(--store-accent, #e8c97a); font-weight: 400; margin-bottom: 16px; }
+.menu-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 960px; margin: 0 auto 36px; }
+.menu-photos__item { margin: 0; }
+.menu-photos__item img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; display: block; }
+.menu-photos__item figcaption { margin-top: 8px; font-size: 12px; color: var(--white-70); text-align: center; line-height: 1.5; }
 .menu-picks { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 auto 40px; max-width: 960px; }
 .menu-picks li { border: 1px solid var(--white-15); border-radius: 12px; padding: 18px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; background: var(--white-05); }
 .menu-picks__name { font-size: 14px; color: var(--white-90); line-height: 1.6; }
@@ -1785,6 +1789,8 @@ body.page-about .breadcrumb li[aria-current="page"] { color: var(--text-dark); }
 .menu-notes li::before { content: '※'; }
 @media (max-width: 768px) {
   .menu-picks { grid-template-columns: 1fr 1fr; }
+  .menu-photos { gap: 6px; }
+  .menu-photos__item figcaption { font-size: 11px; }
   .menu-cats { grid-template-columns: 1fr; }
   .menu-system { padding: 4px 16px; }
 }
